@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Elements</title>
+    <style>
+        p::first-line {
+            color: blue;
+            font-variant: small-caps;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: xx-large;
+        }
+
+        h2::before {
+            content: url('Images/img101.gif');
+        }
+
+        h2::after {
+            content: url('Images/img101.gif');
+        }
+
+        ::marker {
+            color: blue;
+            font-size: larger;
+        }
+
+        ::selection {
+            color: lightblue;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Pseudo Elements</h2>
+    <p>
+        A CSS pseudo-element is used to style specified parts of an element. For example, it can be used to:
+    <ul>
+        <li>Style the first letter, or line, of an element</li>
+        <li>Insert content before, or after, the content of an element</li>
+    </ul>
+    </p>
+
+    <h2>The ::first-line Pseudo-element</h2>
+    <p>
+        You can use the ::first-line pseudo-element to add a special effect to the first line of a text. Some more text.
+        And even more, and more, and more, and more, and more, and more, and more, and more, and more, and more, and
+        more,
+        and more.
+    </p>
+
+    <h2>The ::first-letter Pseudo-element</h2>
+    <p>
+        You can use the ::first-line pseudo-element to add a special effect to the first line of a text. Some more text.
+        And even more, and more, and more, and more, and more, and more, and more, and more, and more, and more, and
+        more,
+        and more.
+    </p>
+
+    <h2>The ::before Pseudo-element</h2>
+    <p>
+        You can use the ::before pseudo-element to insert content before the content of an element. As you can see it
+        has been used on all h2 element.
+    </p>
+
+    <h2>The ::after Pseudo-element</h2>
+    <p>
+        You can use the ::after pseudo-element to insert content before the content of an element. As you can see it
+        has been used on all h2 element.
+    </p>
+
+    <h2>The ::marker Pseudo-element</h2>
+    <ul>
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ul>
+
+    <ol>
+        <li>First</li>
+        <li>Second</li>
+        <li>Third</li>
+    </ol>
+
+    <h2>The ::selection Pseudo-element</h2>
+    <p>
+        Try selecting some text from this page...
+    </p>
+</body>
+
+</html>

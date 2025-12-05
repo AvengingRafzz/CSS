@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Rounded Corners</title>
+    <style>
+        #rcorner1 {
+            border-radius: 25px;
+            background: skyblue;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+
+        #rcorner2 {
+            border-radius: 25px;
+            border: 2px solid skyblue;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+
+        #rcorner3 {
+            border-radius: 25px;
+            background: url(Images/img101.jpg);
+            background-position: left top;
+            background-repeat: repeat;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+
+        #rcorners1 {
+            border-radius: 15px 50px 30px 5px;
+            background: skyblue;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+
+        #rcorners2 {
+            border-radius: 15px 50px 30px;
+            background: skyblue;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+
+        #rcorners3 {
+            border-radius: 15px 50px;
+            background: skyblue;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+
+        #rcorners4 {
+            border-radius: 15px;
+            background: skyblue;
+            padding: 20px;
+            width: 200px;
+            height: 150px;
+        }
+    </style>
+</head>
+
+<body>
+    <p>With the CSS border-radius property we can give elements rounded corners</p>
+    <p>Rounded corners for an element with a specified background color:</p>
+    <p id="rcorner1">Rounded corners!</p>
+    <p>Rounded corners for an element with a border:</p>
+    <p id="rcorner2">Rounded corners!</p>
+    <p>Rounded corners for an element with a background image:</p>
+    <p id="rcorner3">Rounded corners!</p>
+
+    <p>
+        The border-radius property can have from one to four values. Here are the rules:
+    </p>
+
+    <p>Four values - border-radius: 15px 50px 30px 5px:</p>
+    <p id="rcorners1"></p>
+
+    <p>Three values - border-radius: 15px 50px 30px:</p>
+    <p id="rcorners3"></p>
+
+    <p>Two values - border-radius: 15px 50px:</p>
+    <p id="rcorners3"></p>
+
+    <p>One value - border-radius: 15px:</p>
+    <p id="rcorners4"></p>
+
+    <p>Elliptical border - border-radius: 50px / 15px:</p>
+    <p id="ellipse1"></p>
+    
+    <p>Elliptical border - border-radius: 15px / 50px:</p>
+    <p id="ellipse2"></p>
+    
+    <p>Ellipse border - border-radius: 50%:</p>
+    <p id="ellipse3"></p>
+</body>
+
+</html>

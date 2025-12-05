@@ -1,0 +1,472 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tailwind CSS</title>
+</head>
+
+<body>
+    <!-- <h1>Typography</h1>
+    <div>
+        <hr>
+        <h2>Margin and Padding</h2>
+        <hr>
+        <div>
+            <p class="px-6 py-6 mx-12 my-12">Margin and Padding are applied to this para.</p>
+            <div class="flex flex-row-reverse space-x-3 space-x-reverse">
+                <div>01</div>
+                <div>02</div>
+                <div>03</div>
+            </div>
+        </div>
+        <hr>
+        <h2>Width and Height</h2>
+        <hr>
+        <div>
+            <div class="w-96 h-96 bg-blue-300">Some div...</div>
+            <div class="w-80 h-80 bg-blue-300">Some div...</div>
+            <div class="w-64 h-64 bg-blue-300">Some div...</div>
+            <div class="w-48 h-48 bg-blue-300">Some div...</div>
+            <div class="w-40 h-40 bg-blue-300">Some div...</div>
+            <div class="w-32 h-32 bg-blue-300">Some div...</div>
+            <div class="w-24 h-24 bg-blue-300">Some div...</div>
+            <div class="flex">
+                <p class="w-1/2 bg-red-300">Hello...</p>
+                <p class="w-1/2 bg-green-300">World!!!</p>
+            </div>
+            <div class="flex">
+                <p class="w-1/3 h-1/3 bg-red-300">Hello...</p>
+                <p class="w-2/3 h-2/3 bg-green-300">World!!!</p>
+            </div>
+            <p class="min-w-fit min-h-fit bg-red-300">Hello...</p>
+            <p class="max-w-full max-h-full bg-green-300">World!!!</p>
+        </div>
+        <hr>
+        <h2>Font Size, Weight, and Style</h2>
+        <hr>
+        <div>
+            <p class="text-sm">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error eaque doloremque dolores
+                ex
+                id? Ad, maiores atque modi rem eum porro quo nisi.</p>
+            <p class="text-4xl">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error eaque doloremque dolores
+                ex
+                id? Ad, maiores atque modi rem eum porro quo nisi.</p>
+            <p class="text-2xl font-thin">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error eaque
+                doloremque
+                dolores ex id? Ad, maiores atque modi rem eum porro quo nisi.</p>
+            <p class="text-2xl font-medium">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error eaque
+                doloremque
+                dolores ex id? Ad, maiores atque modi rem eum porro quo nisi.</p>
+            <p class="text-2xl font-black">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error eaque
+                doloremque
+                dolores ex id? Ad, maiores atque modi rem eum porro quo nisi.</p>
+            <p class="italic">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error eaque doloremque dolores
+                ex
+                id? Ad, maiores atque modi rem eum porro quo nisi.</p>
+        </div>
+        <hr>
+        <h2>Line Spacing</h2>
+        <hr>
+        <div>
+            <p class="tracking-tighter leading-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa
+                consequuntur
+                consequatur dignissimos eligendi reprehenderit iste dolor, laudantium veritatis eum ab doloremque
+                commodi!
+                Animi.</p>
+            <p class="tracking-normal leading-normal">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa
+                consequuntur consequatur dignissimos eligendi reprehenderit iste dolor, laudantium veritatis eum ab
+                doloremque commodi! Animi.</p>
+            <p class="tracking-widest leading-96">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa
+                consequuntur
+                consequatur dignissimos eligendi reprehenderit iste dolor, laudantium veritatis eum ab doloremque
+                commodi!
+                Animi.</p>
+        </div>
+        <hr>
+        <h2>Lists</h2>
+        <hr>
+        <div>
+            <ul class="list-disc mx-5">
+                <li>C++</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+            </ul>
+        </div>
+        <hr>
+        <h2>Text Capitalize, Overflow, Decoration</h2>
+        <hr>
+        <div>
+            <p class="capitalize">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam, ullam quam, minima
+                ducimus voluptas
+                necessitatibus reprehenderit maxime delectus laboriosam blanditiis voluptatem quidem dignissimos.</p>
+            <p class="uppercase">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam, ullam quam, minima
+                ducimus
+                voluptas
+                necessitatibus reprehenderit maxime delectus laboriosam blanditiis voluptatem quidem dignissimos.</p>
+            <p class="lowercase">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam, ullam quam, minima
+                ducimus
+                voluptas
+                necessitatibus reprehenderit maxime delectus laboriosam blanditiis voluptatem quidem dignissimos.</p>
+            <p class="bg-blue-400 normal-case truncate">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Totam, ullam quam, minima ducimus voluptas necessitatibus reprehenderit maxime delectus laboriosam
+                blanditiis voluptatem quidem dignissimos, minima
+                ducimus quam totam.</p>
+            <p class="bg-purple-400 normal-case text-ellipsis">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Totam, ullam quam, minima ducimus voluptas necessitatibus reprehenderit maxime delectus laboriosam
+                blanditiis voluptatem quidem dignissimos, minima
+                ducimus quam totam.</p>
+            <p class="h-16 bg-red-400 normal-case text-ellipsis overflow-hidden">Lorem ipsum dolor sit amet consectetur,
+                adipisicing elit.
+                Totam, ullam quam, minima ducimus voluptas necessitatibus reprehenderit maxime delectus laboriosam
+                blanditiis voluptatem quidem dignissimos, minima
+                ducimus quam totam.Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Totam, ullam quam, minima ducimus voluptas necessitatibus reprehenderit maxime delectus laboriosam
+                blanditiis voluptatem quidem dignissimos, minima
+                ducimus quam totam.Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Totam, ullam quam, minima ducimus voluptas necessitatibus reprehenderit maxime delectus laboriosam
+                blanditiis voluptatem quidem dignissimos, minima
+                ducimus quam totam.</p>
+            <p class="bg-amber-100 text-justify">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci
+                neque
+                doloribus
+                nobis esse eos, odit sit
+                debitis nostrum vitae perferendis praesentium facilis optio voluptas consectetur quam eveniet velit
+                corporis
+                pariatur <span class="font-bold underline decoration-blue-700 decoration-wavy">repellat culpa ea animi
+                    quaerat! Quia natus
+                    doloremque soluta blanditiis
+                    autem! Quisquam
+                    reprehenderit, quae sunt</span> eveniet magnam explicabo voluptatum ea tempore et sequi corrupti,
+                dolorem
+                labore.Lorem ipsum dolor, <span class="underline decoration-double"> sit amet consectetur adipisicing
+                    elit.
+                    Adipisci neque </span> doloribus
+                nobis esse eos, odit sit
+                debitis nostrum <span class="underline decoration-red-500 decoration-2">vitae perferendis praesentium
+                    facilis optio
+                    voluptas
+                    consectetur quam eveniet
+                    velit
+                    corporis
+                    pariatur repellat culpa ea animi quaerat! Quia natus doloremque soluta blanditiis autem! Quisquam
+                    reprehenderit, quae sunt eveni</span> et magnam <span
+                    class="underline decoration-dashed decoration-blue-500"> explicabo voluptatum ea
+                    voluptatum ea tempore et sequi corrupti,
+                    dolorem
+                    labore.Lorem ipsum dolor, sit amet consectetur adipisicing elit.</span> Adipisci neque doloribus
+                nobis esse eos, odit sit
+                debitis nostrum vitae perferendis praesentium facilis optio voluptas consectetur quam eveniet velit
+                corporis
+                pariatur repellat culpa ea animi quaerat! Quia natus doloremque soluta blanditiis autem! Quisquam
+                reprehenderit, quae sunt eveniet magnam explicabo voluptatum ea tempore et sequi corrupti, dolorem
+                labore.Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci neque doloribus
+                nobis esse eos, odit sit
+                debitis nostrum vitae perferendis praesentium facilis optio voluptas consectetur quam eveniet velit
+                corporis
+                pariatur repellat culpa ea animi quaerat! Quia natus doloremque soluta blanditiis autem! Quisquam
+                reprehenderit, quae sunt eveniet magnam explicabo voluptatum ea tempore et sequi corrupti, dolorem
+                labore.Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci neque doloribus
+                nobis esse eos, odit sit
+                debitis nostrum vitae perferendis praesentium facilis optio voluptas consectetur quam eveniet velit
+                corporis
+                pariatur repellat culpa ea animi quaerat! Quia natus doloremque soluta blanditiis autem! Quisquam
+                reprehenderit, quae sunt eveniet magnam explicabo voluptatum ea tempore et sequi corrupti, dolorem
+                labore.Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci neque doloribus
+                nobis esse eos, odit sit
+                debitis nostrum vitae perferendis praesentium facilis optio voluptas consectetur quam eveniet velit
+                corporis
+                pariatur repellat culpa ea animi quaerat! Quia natus doloremque soluta blanditiis autem! Quisquam
+                reprehenderit, quae sunt eveniet magnam explicabo voluptatum ea tempore et sequi corrupti, dolorem
+                labore.
+            </p>
+        </div>
+        <hr>
+        <h2>Background</h2>
+        <hr>
+        <div>
+            <div class="h-60 bg-gradient-to-r from-blue-500 to-red-900">
+                <h1 class="text-center text-5xl font-semibold text-purple-500"> Lorem ipsum dolor</h1>
+            </div>
+            <div class="bg-contain bg-no-repeat bg-fixed"> <img class="w-4xl" src="img107.jpg"
+                    alt="A woman running in front of a beach, with mountians in the background">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur adipisci eaque hic illum eveniet
+                    asperiores fugiat, officiis eligendi repellat tenetur expedita ea quibusdam soluta aut, quas commodi
+                    itaque
+                    vel blanditiis. Alias quasi dicta corrupti quia! Labore tenetur unde soluta iure magni deleniti
+                    ullam
+                    eveniet obcaecati, fugiat, officiis esse tempore maxime dolore non veritatis qui odio neque
+                    reiciendis
+                    dolor
+                    dolorem temporibus ut modi! Unde laudantium sint tempora perferendis eveniet aperiam eligendi quis
+                    aut,
+                    nostrum iste et excepturi at nulla non molestiae rerum impedit ex? Maxime excepturi quisquam
+                    doloribus
+                    aliquam, quibusdam totam! Odit ipsum vitae aliquid assumenda? Et rerum accusantium pariatur eius
+                    aperiam
+                    optio animi soluta! In corrupti a aperiam voluptates officiis odio autem id cum. Dolorum, dolore!
+                    Nihil
+                    officia tenetur alias. Facere nam libero odit velit iusto repellendus recusandae omnis rerum
+                    repudiandae
+                    vero pariatur deleniti excepturi, dicta illo commodi modi quisquam laborum non, aliquam obcaecati
+                    sapiente
+                    est! Harum, aperiam itaque. Ad, nemo! Eaque blanditiis praesentium officiis voluptatibus placeat
+                    adipisci
+                    velit libero quae, quam dignissimos dolorum. Aperiam ipsam nisi nemo dignissimos expedita totam
+                    maxime
+                    veritatis modi soluta harum, excepturi minima iure vel eum optio dolorem. Maiores aliquid, eaque
+                    modi
+                    aperiam, voluptate magnam ipsa totam, odit repellendus molestiae inventore cumque iusto harum animi
+                    libero
+                    accusamus sit. Delectus, modi illum ad aliquam, voluptates dignissimos voluptatum maiores beatae
+                    necessitatibus voluptatem ab voluptate corporis dicta ducimus ipsa, magnam quas quibusdam architecto
+                    repudiandae labore? Quos numquam modi ad amet distinctio est ab illum provident aut nulla, sapiente
+                    illo
+                    repudiandae consectetur fugiat deleniti excepturi, nihil unde. Delectus, voluptates illum
+                    consequatur
+                    molestias accusamus nostrum numquam, quia quas ea voluptatem enim minus ipsum iure officia
+                    exercitationem
+                    repellat optio, id unde beatae! Cupiditate, libero necessitatibus! Eos quod quaerat iure hic
+                    consequatur
+                    omnis quidem dolores pariatur impedit earum accusamus velit, vitae ut nulla odio eveniet corporis
+                    possimus!
+                    Dignissimos laudantium sed ducimus animi, repellat cumque dolorum iure exercitationem. Doloremque
+                    fuga
+                    nesciunt, officiis pariatur reprehenderit est labore adipisci quod magni et dicta recusandae
+                    accusamus
+                    asperiores illo rem debitis quasi quae excepturi neque molestias? Illo enim dolorem ullam impedit,
+                    laboriosam deleniti qui rem et dignissimos blanditiis quasi, omnis pariatur odio repellat obcaecati
+                    harum
+                    doloremque quam temporibus dolore ea. Perferendis assumenda voluptate nisi odio repellat, corrupti
+                    iste.
+                    Quibusdam voluptatum esse debitis blanditiis consequuntur, voluptas sequi distinctio temporibus
+                    maxime
+                    aut
+                    iusto nulla molestiae provident nihil inventore similique officia omnis! Asperiores, inventore.
+                    Delectus
+                    accusamus amet iure quasi ullam in minima praesentium, dicta, quam iusto hic voluptas culpa optio,
+                    enim
+                    laboriosam explicabo perferendis atque doloribus ab eum. Dolorem deleniti corporis quae veritatis
+                    obcaecati
+                    aut possimus necessitatibus quis! Eius laboriosam, saepe nulla esse consequuntur, odit excepturi
+                    ipsum
+                    fugiat corrupti minima possimus vel officiis delectus illum pariatur error quasi totam minus
+                    sapiente
+                    ipsam
+                    alias? Ut ullam, a rerum itaque autem voluptatem porro quaerat et facere eos, velit quibusdam
+                    architecto
+                    perspiciatis maiores minima voluptas obcaecati assumenda laboriosam veritatis blanditiis, reiciendis
+                    vitae
+                    at veniam unde? Error eos quos cumque enim iure libero voluptatem praesentium laboriosam impedit
+                    quas
+                    perferendis ducimus facere at placeat pariatur a nemo ex molestias eligendi soluta minus, iusto
+                    omnis
+                    ea!
+                    Labore, accusamus molestias. Ut, delectus perspiciatis unde illum, quis natus voluptate repellendus
+                    incidunt
+                    maxime error dicta modi tenetur expedita iste magni quas aperiam doloremque deleniti qui tempora
+                    repellat
+                    dolor? Error optio quaerat odio eveniet blanditiis ullam delectus quo aliquam possimus accusantium!
+                    Perferendis quae dolorum doloremque beatae magni voluptatibus atque quos nihil quod cum, nam
+                    architecto?
+                    Deleniti iure praesentium ducimus, consectetur optio dolor debitis sint exercitationem, laborum vero
+                    nostrum
+                    minima nam nobis quidem unde quis sit. Ex ducimus animi dolorum voluptas voluptatibus tempora at
+                    nulla
+                    similique ipsum quia, a facilis tempore modi eveniet ad vel hic, adipisci cum numquam maxime autem.
+                    Mollitia
+                    quisquam magnam possimus, quia accusamus consectetur molestias a modi eum ab aliquam voluptatum
+                    tempora,
+                    quam ipsa itaque repudiandae animi culpa molestiae fuga iusto deleniti. Corporis alias itaque
+                    mollitia
+                    pariatur quod eveniet quis distinctio sunt dolore natus voluptatibus a earum, quasi minus odit eius
+                    delectus
+                    laboriosam aspernatur expedita reprehenderit voluptas nam quidem. Ut dolores, praesentium magni
+                    minima
+                    dolore neque quidem. Similique cum odio neque quasi, labore excepturi sed molestias, aperiam
+                    distinctio
+                    praesentium atque consequatur corporis adipisci dolorum dolorem eum? Dolores beatae odit ratione
+                    iure
+                    expedita aut! Eaque ipsum reprehenderit alias doloremque dolores assumenda consectetur amet odit,
+                    labore
+                    commodi at sed ea qui a adipisci temporibus minus cumque quod illum corporis molestiae asperiores
+                    impedit
+                    perspiciatis. Asperiores quam tempore sequi vitae architecto repudiandae, maxime, debitis nostrum
+                    expedita
+                    sed ex quas. Officiis, eveniet culpa. Corrupti cum sint illo exercitationem nesciunt culpa ducimus
+                    deserunt
+                    dignissimos quae praesentium. A aliquam magni pariatur doloremque quo suscipit officia maxime
+                    asperiores,
+                    dicta exercitationem in error repellat impedit possimus reprehenderit nulla? Itaque odio ut
+                    obcaecati.
+                    Veritatis, delectus! Corporis sunt quaerat nam aliquid. Modi debitis porro est non laborum!
+                    Molestiae,
+                    tenetur temporibus numquam sed eius veniam, tempore commodi corrupti neque cupiditate ab dolor
+                    architecto.
+                    Ad fuga nulla minus accusamus mollitia maxime inventore provident dolorum possimus doloremque
+                    veritatis
+                    rem
+                    unde voluptates voluptate, consectetur ipsa perspiciatis tenetur ex cumque necessitatibus quod
+                    eligendi.
+                    Cumque perferendis laudantium architecto debitis incidunt quam ad odio praesentium molestias sunt.
+                    Maiores
+                    exercitationem facilis, dolorem pariatur obcaecati eaque eos expedita quae ratione nobis nesciunt
+                    magnam
+                    magni impedit similique omnis, ex, mollitia praesentium velit temporibus quod vel voluptatum
+                    molestias
+                    ad
+                    nemo. Qui rem voluptatibus asperiores distinctio ea praesentium, et eligendi architecto, ut eaque
+                    perferendis iure animi repellendus, explicabo veritatis! Impedit minus quo ipsum eveniet corporis at
+                    cupiditate officiis quis beatae? Reprehenderit perspiciatis quasi magni nam nobis nemo earum
+                    officia.
+                    Esse
+                    magnam repellendus voluptas eos suscipit officiis, error repudiandae quod nihil inventore amet
+                    tenetur,
+                    optio dolore nemo quibusdam sequi provident placeat vel possimus, officia dolor. Rem voluptatum
+                    accusamus
+                    repellendus dolor voluptatibus architecto nam quis assumenda iste perferendis totam, temporibus
+                    officiis,
+                    aliquid dolore ipsa. Sed optio similique enim adipisci dolores sint odit, sequi nulla accusamus
+                    impedit
+                    doloribus est repellendus quod totam, minima error, dolore nesciunt excepturi! Quod voluptate nemo
+                    laboriosam vel rem similique tenetur cumque. Et, animi mollitia necessitatibus numquam culpa cumque
+                    quidem!
+                    Aspernatur odio accusamus quam incidunt autem rerum, assumenda laborum tempora suscipit minus.
+                    Numquam,
+                    perferendis exercitationem ipsa ut enim beatae.</p>
+            </div>
+        </div>
+        <hr>
+    </div> -->
+
+    <!-- <h1>Borders</h1>
+    <div>
+        <hr>
+        <h2>Basic Radius</h2>
+        <hr>
+        <div>
+            <div class="bg-green-500 w-72 h-36 rounded-2xl m-7">Rounded 2xl</div>
+            <div class="bg-green-500 w-72 h-36 rounded-full m-7">Rounded Full</div>
+            <div class="bg-green-500 w-72 h-36 rounded-t-full m-7">Rounded Top Full</div>
+            <div class="bg-green-500 w-72 h-36 rounded-b-full m-7">Rounded Bottom Full</div>
+        </div>
+        <hr>
+        <h2>Border Style</h2>
+        <hr>
+        <div>
+            <div class="m-5 border-4 border-blue-400 border-dotted">Lorem ipsum dolor sit amet, consectetur adipisicing
+                elit. Placeat
+                ullam quaerat officiis doloribus non, minus dignissimos omnis assumenda iusto temporibus reprehenderit
+                sed quidem rem
+                eius.
+            </div>
+        </div>
+        <hr>
+        <h2>Divider</h2>
+        <hr>
+        <div>
+            <div class="flex m-5 divide-x-4 divide-amber-500 divide-dotted">
+                <div class="w-36 h-20 bg-fuchsia-500">One</div>
+                <div class="w-36 h-20 bg-fuchsia-500">Two</div>
+                <div class="w-36 h-20 bg-fuchsia-500">Three</div>
+                <div class="w-36 h-20 bg-fuchsia-500">Four</div>
+                <div class="w-36 h-20 bg-fuchsia-500">Five</div>
+            </div>
+        </div>
+        <hr>
+        <h2>Outline</h2>
+        <hr>
+        <div>
+            <div class="w-60 h-60 bg-slate-600 outline-amber-300 outline-offset-8 outline-double"></div>
+            INFO: borders add to the width of the box and increase it. Outline does not add to the width of the box so it does not increases the width of the box.
+        </div>
+        <hr>
+        <h2>Opacity and Box-Shadow</h2>
+        <hr>
+        <div>
+            <button
+                class="text-black font-bold bg-red-500 w-20 m-5 rounded-full shadow-lg shadow-red-500/50 opacity-25">
+                Click Here
+            </button>
+            <button
+                class="text-black font-bold bg-green-500 w-20 m-5 rounded-full shadow-lg shadow-green-500/50 opacity-50">
+                Click Here
+            </button>
+            <button
+                class="text-black font-bold bg-blue-500 w-20 m-5 rounded-full shadow-lg shadow-blue-500/50 opacity-75">
+                Click Here
+            </button>
+        </div>
+        <hr>
+    </div> -->
+
+    <!-- <h1>Layout</h1>
+    <div>
+        <hr>
+        <h2>Flexbox</h2>
+        <hr>
+        <div>
+            <div class="flex flex-row-reverse">
+                <div class="bg-red-500 basis-16">One</div>
+                <div class="bg-green-500 basis-32">Two</div>
+                <div class="bg-blue-500 basis-64">Three</div>
+            </div>
+            <div class="flex flex-col">
+                <div class="bg-red-500 basis-16">One</div>
+                <div class="bg-green-500 basis-32">Two</div>
+                <div class="bg-blue-500 basis-64">Three</div>
+            </div>
+            <div class="flex flex-wrap">
+                <div class="bg-red-500 w-1/2">One</div>
+                <div class="bg-green-500 w-1/2">Two</div>
+                <div class="bg-blue-500 w-1/2">Three</div>
+            </div>
+            <div class="flex flex-no-wrap">
+                <div class="bg-red-500 w-1/2">One</div>
+                <div class="bg-green-500 w-1/2">Two</div>
+                <div class="bg-blue-500 w-1/2">Three</div>
+            </div>
+            <div class="flex flex-no-wrap">
+                <div class="bg-red-500 grow order-last">One</div>
+                <div class="bg-green-500 grow">Two</div>
+                <div class="bg-blue-500 h-20 grow-0">Three</div>
+                <div class="bg-orange-500 grow order-5">Four</div>
+                <div class="bg-lime-500 grow">Five</div>
+                <div class="bg-cyan-500 grow order-3">Six</div>
+            </div>
+            <div class="flex flex-no-wrap justify-center">
+                <div class="bg-red-500">One</div>
+                <div class="bg-green-500">Two</div>
+                <div class="bg-blue-500">Three</div>
+                <div class="bg-orange-500">Four</div>
+                <div class="bg-lime-500">Five</div>
+                <div class="bg-cyan-500">Six</div>
+            </div>
+            <div class="flex flex-wrap h-60 items-stretch">
+                <div class="bg-red-500 w-1/3">One</div>
+                <div class="bg-green-500 w-1/3">Two</div>
+                <div class="bg-blue-500 w-1/3 self-end">Three</div>
+                <div class="bg-orange-500 w-1/3 self-end">Four</div>
+                <div class="bg-lime-500 w-1/3">Five</div>
+                <div class="bg-cyan-500 w-1/3">Six</div>
+            </div>
+        </div>
+        <hr>
+        <h2>Designing: Hover, Focus, and Active</h2>
+        <hr>
+        <div>
+            <button
+                class="bg-pink-600 rounded-md text-sm px-5 py-2 mx-5 my-2 text-white hover:bg-pink-900 transition ease-in-out delay-100 active:bg-green-800 focus:bg-blue-700">
+                Click Here
+            </button>
+        </div>
+        <hr>
+    </div> -->
+
+</body>
+
+</html>

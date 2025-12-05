@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Paddings</title>
+    <style>
+        body {
+            background-color: aqua;
+        }
+
+        #paddingtop {
+            border: 5px solid red;
+            padding-top: 50px;
+        }
+
+        #paddingbottom {
+            border: 5px solid red;
+            padding-bottom: 50px;
+        }
+
+        #paddingright {
+            border: 5px solid red;
+            padding-right: 50px;
+        }
+
+        #paddingleft {
+            border: 5px solid red;
+            padding-left: 50px;
+        }
+
+        #one {
+            border: 5px solid red;
+            padding: 25px;
+        }
+
+        #two {
+            border: 5px solid red;
+            padding: 25px 50px;
+        }
+
+        #three {
+            border: 5px solid red;
+            padding: 25px 50px 100px;
+        }
+
+        #four {
+            border: 5px solid red;
+            padding: 25px 50px 100px 200px;
+        }
+
+        div.ex1 {
+            width: 300px;
+            background-color: whitesmoke;
+        }
+
+        div.ex2 {
+            width: 300px;
+            padding: 25px;
+            background-color: blueviolet;
+        }
+
+        div.ex3 {
+            width: 300px;
+            padding: 25px;
+            background-color: powderblue;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="paddingtop">This paragraph has top padding</p>
+    <p id="paddingbottom">This paragraph has bottom padding</p>
+    <p id="paddingright">This paragraph has right padding</p>
+    <p id="paddingleft">This paragraph has left padding</p>
+    <p id="one">top, botttom, right and left: 25px</p>
+    <p id="two">top and bottom: 25px, right and left: 50px</p>
+    <p id="three">top: 25px, right and left: 50px, bottom: 100px</p>
+    <p id="four">top: 25px, right: 50px, bottom: 100px, left: 200px</p>
+    <div class="ex1">This div is 300px wide.</div>
+    <br>
+    <div class="ex2">The width of this div is 350px, even though it is defined as 300px in the CSS beecause padding of
+        25px is added on left and right side.</div>
+    <br>
+    <div class="ex3">The width of this div is 300px, even though it is defined as 300px in the CSS and padding of 25px
+        is added on left and right side since box-sizing property is used.</div>
+</body>
+
+</html>

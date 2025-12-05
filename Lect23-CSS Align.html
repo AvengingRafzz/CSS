@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Align</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        div.center {
+            margin: auto;
+            width: 60%;
+            border: 5px solid blue;
+            padding: 10px;
+        }
+
+        p.center {
+            text-align: center;
+            border: 5px solid blue;
+            width: 50%;
+        }
+
+        img.center {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 50%;
+        }
+
+        .position_right {
+            position: absolute;
+            right: 10px;
+            border: 5px solid blue;
+            width: 48%;
+            padding: 5px;
+        }
+
+        .position_left {
+            position: absolute;
+            left: 10px;
+            border: 5px solid blue;
+            width: 48%;
+            padding: 5px;
+        }
+
+        .float_left {
+            float: left;
+            border: 5px solid blue;
+            width: 48%;
+            padding: 5px;
+        }
+
+        .float_right {
+            float: right;
+            border: 5px solid blue;
+            width: 48%;
+            padding: 5px;
+        }
+
+        .vertical_center {
+            padding: 70px 0;
+            border: 5px solid blue;
+        }
+
+        .pd_and_ta {
+            padding: 70px 0;
+            border: 5px solid blue;
+            text-align: center;
+        }
+
+        .line_height {
+            line-height: 200px;
+            height: 200px;
+            border: 5px solid blue;
+            text-align: center;
+        }
+
+        .po_and_tr {
+            height: 200px;
+            position: relative;
+            border: 5px solid blue;
+        }
+
+        .po_and_tr p {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .flexbox {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            border: 5px solid blue;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Center Align Elements</h2>
+    <div class="center">
+        This div tag is centered. Center property will not work if width is not set or set to 100%.
+    </div>
+
+    <h2>Center Align text</h2>
+    <p class="center">
+        This text is centered
+    </p>
+
+    <h2>Center Align Images</h2>
+    <img src="Images/img102.jpg" alt="blue backdrop" class="center">
+
+    <h2>Left and Right Align using position</h2>
+    <p class="position_right">
+        In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind
+        ever since.
+    </p>
+    <p class="position_left">
+        In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind
+        ever since.
+    </p>
+    <br><br><br><br><br>
+
+    <h2>Left and Right Align using float</h2>
+    <p class="float_left">
+        In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind
+        ever since.
+    </p>
+    <p class="float_right">
+        In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind
+        ever since.
+    </p>
+
+    <h2>Center Vertically using padding</h2>
+    <p class="vertical_center">
+        I am a text vertically centered.
+    </p>
+
+    <h2>Center Horizontally and Vertically using padding and text-align:center</h2>
+    <p class="pd_and_ta">
+        I am a text horizontally and vertically centered.
+    </p>
+
+    <h2>Center Horizontally and Vertically using line-height</h2>
+    <p class="line_height">
+        I am a text horizontally and vertically centered.
+    </p>
+
+    <h2>Center Horizontally and Vertically using position and transform</h2>
+    <div class="po_and_tr">
+        <p>
+            I am a text horizontally and vertically centered.
+        </p>
+    </div>
+
+    <h2>Center Horizontally and Vertically using flexbox</h2>
+    <div class="flexbox">
+        <p>
+            I am a text horizontally and vertically centered.
+        </p>
+    </div>
+
+</body>
+
+</html>

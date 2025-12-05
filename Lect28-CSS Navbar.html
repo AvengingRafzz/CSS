@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Navbar</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        h2 {
+            text-align: center;
+            text-decoration: double underline;
+        }
+
+        .vertical ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            width: 200px;
+            background-color: lightblue;
+            /* For fixed vertical navbar
+            height: 100%;
+            position: fixed;
+            overflow: auto; */
+        }
+
+        .vertical li a {
+            display: block;
+            color: blue;
+            padding: 8px 16px;
+            text-decoration: none;
+            text-align: center;
+            border: 2px solid cyan;
+        }
+
+        /* Change the link color on hover */
+        .vertical li a:hover:not(.active) {
+            background-color: darkblue;
+            color: white;
+            text-decoration: underline;
+        }
+
+        .vertical .active {
+            background-color: darkblue;
+            color: white;
+            text-decoration: underline;
+        }
+
+        .horizontal ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: lightblue;
+        }
+
+        .inline li {
+            display: inline;
+        }
+
+        .float li {
+            float: left;
+        }
+
+        .float li a {
+            display: block;
+            padding: 8px;
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Navigation bar (Navbar)</h2>
+    <p>Two types of navigation bar: Vertical Navbar and Horizontal navbar</p>
+
+    <h2>Vertical Navbar</h2>
+    <div class="vertical">
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </div>
+
+    <h2>Horizontal Navbar</h2>
+    <div class="horizontal">
+        <h3>Inline List Items</h3>
+        <div class="inline">
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+        <h3>Float List Items</h3>
+        <div class="float">
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Links</title>
+    <style>
+        /*
+        unvisited link
+        a:link {
+            color: red;
+            text-decoration: none;
+            background-color: lightcyan;
+        }
+
+        visited link
+        a:visited {
+            color: green;
+            text-decoration: none;
+            background-color: yellowgreen;
+        }
+
+        mouse over link
+        a:hover {
+            color: yellow;
+            text-decoration: underline;
+            background-color: darkgreen;
+        }
+
+        selected link
+        a:active {
+            color: blue;
+            background-color: lightcoral;
+        }
+        */
+        a:link,
+        a:visited {
+            background-color: white;
+            color: black;
+            border: 2px solid green;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        a:hover,
+        a:active {
+            background-color: green;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Styling a link depending on state</h2>
+
+    <p><b><a href="#" target="_blank">This is a link</a></b></p>
+    <p><b>Note:</b> a:hover MUST come after a:link and a:visited in the CSS definition in order to be effective.</p>
+    <p><b>Note:</b> a:active MUST come after a:hover in the CSS definition in order to be effective.</p>
+
+</body>
+
+</html>

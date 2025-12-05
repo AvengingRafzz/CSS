@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Margins</title>
+    <style>
+        body {
+            background-color: aqua;
+        }
+
+        #margintop {
+            margin-top: 100px;
+        }
+
+        #marginbottom {
+            margin-bottom: 150px;
+        }
+
+        #marginright {
+            margin-right: 500px;
+        }
+
+        #marginleft {
+            margin-left: 125px;
+        }
+
+        #one {
+            margin: 25px;
+        }
+
+        #two {
+            margin: 25px 50px;
+        }
+
+        #three {
+            margin: 25px 50px 100px;
+        }
+
+        #four {
+            margin: 25px 50px 100px 200px;
+        }
+
+        .marginauto {
+            width: 200px;
+            margin: auto;
+        }
+
+        .margininherit {
+            width: 200px;
+            margin: inherit;
+        }
+
+        h1 {
+            margin: 0 0 50px 0;
+        }
+
+        h2 {
+            margin: 20px 0 0 0;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="margintop">This paragraph has top margin</p>
+    <p id="marginbottom">This paragraph has bottom margin</p>
+    <p id="marginright">This paragraph has right margin</p>
+    <p id="marginleft">This paragraph has left margin</p>
+    <p id="one">top, botttom, right and left: 25px</p>
+    <p id="two">top and bottom: 25px, right and left: 50px</p>
+    <p id="three">top: 25px, right and left: 50px, bottom: 100px</p>
+    <p id="four">top: 25px, right: 50px, bottom: 100px, left: 200px</p>
+    <div class="marginauto">This div tag has auto margin
+        <p id="margininherit">This paragrapgh has inherited margin from the above divv tag</p>
+    </div>
+    <p>In this example the h1 element has a bottom margin of 50px and the h2 element has a top margin of 20px. So, the
+        vertical margin between h1 and h2 should have been 70px (50px + 20px). However, due to margin collapse, the
+        actual margin ends up being 50px.</p>
+
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+</body>
+
+</html>

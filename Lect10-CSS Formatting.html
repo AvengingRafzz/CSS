@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Formatting</title>
+    <style>
+        body {
+            background-color: lightgrey;
+            color: blue;
+            text-align: left;
+        }
+
+        h1 {
+            background-color: black;
+            color: white;
+            text-align: center;
+            text-decoration: line-through;
+            text-decoration-color: red;
+            text-decoration-style: double;
+            text-decoration-thickness: 5px;
+        }
+
+        div {
+            background-color: blue;
+            color: white;
+            text-align: right;
+            text-align-last: center;
+            line-height: 1.8;
+            letter-spacing: 5px;
+            word-spacing: 10px;
+            /* white-space: nowrap; */
+        }
+
+        p.rtl {
+            direction: rtl;
+            unicode-bidi: bidi-override;
+            text-align: right;
+            text-decoration: overline underline;
+            text-decoration-color: brown;
+            text-decoration-style: wavy;
+            text-decoration-thickness: 25%;
+        }
+
+        p.short {
+            text-decoration: underline lightcoral double 5px;
+            /* text-transform: capitalize; */
+            /* text-transform: lowercase; */
+            text-transform: uppercase;
+            text-indent: 50px;
+            text-shadow: 0 0 5px lightblue, 0 0 10px blue, 0 0 15px darkblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This is a heading with background color black and text color white</h1>
+    <p>This is a paragraph with text color blue.</p>
+    <div>
+        <p>This is another paragraph with background color blue and text color white. This is another paragraph with
+            background color blue and text color white.
+            This is another paragraph with background color blue and text color white. <br>
+            This is another paragraph with
+            background color blue and text color white
+        </p>
+    </div>
+
+    <p class="rtl">This is a RTL paragraph.</p>
+
+    <p class="short">This paragraph has been styled with shorthand property.</p>
+</body>
+
+</html>

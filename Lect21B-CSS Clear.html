@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Clear Property</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .div1 {
+            float: left;
+            padding: 10px;
+            border: 3px solid yellowgreen;
+        }
+
+        .div2 {
+            padding: 10px;
+            border: 3px solid red;
+        }
+
+        .div3 {
+            float: left;
+            padding: 10px;
+            border: 3px solid yellowgreen;
+        }
+
+        .div4 {
+            padding: 10px;
+            border: 3px solid red;
+            clear: left;
+        }
+
+        .div5 {
+            float: right;
+            padding: 10px;
+            border: 3px solid yellowgreen;
+        }
+
+        .div6 {
+            padding: 10px;
+            border: 3px solid red;
+            clear: right;
+        }
+
+        .div7 {
+            float: left;
+            padding: 10px;
+            border: 3px solid yellowgreen;
+        }
+
+        .div8 {
+            padding: 10px;
+            border: 3px solid red;
+            clear: both;
+        }
+
+        .div9 {
+            border: 5px solid gold;
+            padding: 5px;
+        }
+
+        img {
+            float: right;
+        }
+
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h2>Without clear</h2>
+    <div class="div1">div1</div>
+    <div class="div2">
+        div2 - Notice that div2 is after div1 in the HTML code. However, since div1 floats to the left, the text in div2
+        flows around div1.
+    </div>
+    <br><br>
+
+    <h2>With clear left</h2>
+    <div class="div3">div3</div>
+    <div class="div4">
+        div4 - Here, clear: left; moves div4 down below the floating div3. The value "left" clears elements floated to
+        the left.
+    </div>
+    <br><br>
+
+    <h2>With clear right</h2>
+    <div class="div5">div4</div>
+    <div class="div6">
+        div6 - Here, clear: right; moves div6 down below the floating div5. The value "right" clears elements floated to
+        the right.
+    </div>
+    <br><br>
+
+    <h2>With clear both</h2>
+    <div class="div7">div7</div>
+    <div class="div8">
+        div8 - Here, clear: both; moves div8 down below the floating div7. The value "both" clears elements floated to
+        the left and right.
+    </div>
+    <br><br>
+
+    <h2>Without Clearfix Hack</h2>
+    <div class="div9">
+        <img src="Images/img101.jpg" alt="Marigold" width="30%">Lorem ipsum, dolor sit amet consectetur adipisicing
+        elit. Placeat, quos assumenda facilis, dolorem fugit magni harum, similique explicabo officia eius
+        reprehenderit. Quos placeat alias laborum dicta corrupti, deserunt doloremque asperiores.
+    </div>
+    <br><br>
+
+    <h2>Without Clearfix Hack</h2>
+    <div class="div9 clearfix">
+        <img src="Images/img101.jpg" alt="Marigold" width="30%">Lorem ipsum, dolor sit amet consectetur adipisicing
+        elit. Placeat, quos assumenda facilis, dolorem fugit magni harum, similique explicabo officia eius
+        reprehenderit. Quos placeat alias laborum dicta corrupti, deserunt doloremque asperiores.
+    </div>
+</body>
+
+</html>

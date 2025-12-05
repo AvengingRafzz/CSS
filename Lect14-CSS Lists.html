@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Lists</title>
+    <style>
+        .ua {
+            list-style-type: circle;
+            background: #ff9999;
+            padding: 20px;
+        }
+
+        .ub {
+            list-style-type: square;
+        }
+
+        .uc {
+            list-style-image: url('Images/img101.gif');
+        }
+
+        .ub li,
+        .uc li {
+            background: #cce5ff;
+            color: darkblue;
+            margin: 5px;
+        }
+
+        .oa {
+            list-style-type: upper-alpha;
+            background: #3399ff;
+            padding: 20px;
+        }
+
+        .ob {
+            list-style-type: lower-greek;
+        }
+
+        .oc {
+            /* list-style-position: outside; (default) */
+            list-style-position: inside;
+        }
+
+        .ob li,
+        .oc li {
+            background: #ffe5e5;
+            color: darkred;
+            padding: 5px;
+            margin-left: 35px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Unordered List</h2>
+    <ul class="ua">
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ul>
+
+    <ul class="ub">
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ul>
+
+    <ul class="uc">
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ul>
+
+    <h2>Ordered List</h2>
+    <ol class="oa">
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ol>
+
+    <ol class="ob">
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ol>
+
+    <ol class="oc">
+        <li>Coffee - A brewed drink prepared from roasted coffee beans, which are the seeds of berries from the Coffea
+            plant
+        </li>
+        <li>Tea - An aromatic beverage commonly prepared by pouring hot or boiling water over cured leaves of the
+            Camellia
+            sinensis, an evergreen shrub (bush) native to Asia</li>
+        <li>Coca Cola - A carbonated soft drink produced by The Coca-Cola Company. The drink's name refers to two of its
+            original ingredients, which were kola nuts (a source of caffeine) and coca leaves</li>
+    </ol>
+</body>
+
+</html>

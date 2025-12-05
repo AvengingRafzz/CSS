@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Tables</title>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid blueviolet;
+        }
+
+        th,
+        td {
+            margin: 20px;
+            padding: 10px;
+            border-bottom: 1px solid red;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            height: 70px;
+            background-color: greenyellow;
+            color: blue;
+        }
+
+        td {
+            height: 50px;
+            text-align: center;
+            vertical-align: bottom;
+        }
+
+        tr:nth-child(odd) {
+            background-color: aliceblue;
+        }
+
+        tr:hover {
+            background-color: cornflowerblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="overflow-x:auto">
+        <table>
+            <caption>Person Info</caption>
+            <tr>
+                <th>Company</th>
+                <th>Contact</th>
+                <th>Country</th>
+            </tr>
+            <tr>
+                <td>Alfreds Futterkiste</td>
+                <td>Maria Anders</td>
+                <td>Germany</td>
+            </tr>
+            <tr>
+                <td>Centro Moctezuma</td>
+                <td>Francisco Chang</td>
+                <td>Mexico</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>
